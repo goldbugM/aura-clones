@@ -9,7 +9,7 @@
 | design | 100% |
 | motion | 100% |
 | media | 100% |
-| pixel | 98% |
+| pixel | 97% |
 
 ## Detail
 - text similarity: 100%

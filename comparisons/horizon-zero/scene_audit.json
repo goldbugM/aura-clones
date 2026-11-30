@@ -1,0 +1,26 @@
+{
+ "before_backdrop_swap": {
+  "fork": {
+   "score": null,
+   "console_errors": 0,
+   "failed_requests": 0
+  },
+  "react": {
+   "score": null,
+   "console_errors": 0,
+   "failed_requests": 0
+  }
+ },
+ "after_backdrop_swap": {
+  "fork": {
+   "score": null,
+   "console_errors": 0,
+   "failed_requests": 0
+  },
+  "react": {
+   "score": null,
+   "console_errors": 0,
+   "failed_requests": 0
+  }
+ }
+}

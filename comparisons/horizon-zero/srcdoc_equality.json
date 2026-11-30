@@ -1,0 +1,32 @@
+{
+ "note": "first check: character counts; second check (after the backdrop swap): byte counts",
+ "before_backdrop_swap": {
+  "react_srcdoc_vs_fork_index": {
+   "len": 4108128,
+   "ref_len": 4108128,
+   "identical": true,
+   "md5": "57a9b44cc5",
+   "ref_md5": "57a9b44cc5",
+   "placeholders_left": 0,
+   "remote_media_left": 0
+  },
+  "original_shell_srcdoc_vs_original_site": {
+   "len": 4109471,
+   "ref_len": 4108128,
+   "identical": false,
+   "md5": "8c5fd3f74b",
+   "ref_md5": "57a9b44cc5",
+   "placeholders_left": 0,
+   "remote_media_left": 10
+  }
+ },
+ "after_backdrop_swap": {
+  "react_srcdoc_vs_fork_index": {
+   "len": 4108250,
+   "fork_len": 4108250,
+   "identical": true,
+   "md5": "57a9b44cc5",
+   "fork_md5": "57a9b44cc5"
+  }
+ }
+}

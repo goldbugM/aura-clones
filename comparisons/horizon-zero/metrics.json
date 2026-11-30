@@ -2,12 +2,12 @@
  "slug": "horizon-zero",
  "overall": 0.996,
  "structure": 1.0,
- "copy": 1.0,
+ "copy": 0.998,
  "design": 1.0,
  "motion": 1.0,
  "media": 1.0,
- "pixel": 0.975,
- "text_similarity": 1.0,
+ "pixel": 0.973,
+ "text_similarity": 0.997,
  "sections": [
   7,
   7

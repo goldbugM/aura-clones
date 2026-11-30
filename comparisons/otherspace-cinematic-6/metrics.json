@@ -1,0 +1,36 @@
+{
+ "slug": "otherspace-cinematic-6",
+ "overall": 0.836,
+ "structure": 0.822,
+ "copy": 0.847,
+ "design": 0.454,
+ "motion": 0.999,
+ "media": 1.0,
+ "pixel": 0.962,
+ "text_similarity": 0.983,
+ "sections": [
+  7,
+  7
+ ],
+ "headings": [
+  15,
+  15
+ ],
+ "missing_headings": [
+  "mono \u00ae",
+  "soma \u00ae"
+ ],
+ "missing_fonts": [],
+ "img_counts": [
+  0,
+  0
+ ],
+ "heights": [
+  9100,
+  9100
+ ],
+ "console_errors": 2,
+ "failed_requests": 1,
+ "shell_render_original": false,
+ "side_by_side": true
+}

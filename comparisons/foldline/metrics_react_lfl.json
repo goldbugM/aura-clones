@@ -1,0 +1,38 @@
+{
+ "slug": "foldline-react-lfl",
+ "overall": 0.961,
+ "structure": 1.0,
+ "copy": 1.0,
+ "design": 0.823,
+ "motion": 0.958,
+ "media": 1.0,
+ "pixel": null,
+ "text_similarity": 1.0,
+ "sections": [
+  18,
+  18
+ ],
+ "headings": [
+  36,
+  36
+ ],
+ "missing_headings": [],
+ "missing_fonts": [
+  "-apple-system",
+  "arial",
+  "var--mono",
+  "var--serif"
+ ],
+ "img_counts": [
+  10,
+  10
+ ],
+ "heights": [
+  18266,
+  18266
+ ],
+ "console_errors": 0,
+ "failed_requests": 0,
+ "shell_render_original": false,
+ "side_by_side": false
+}

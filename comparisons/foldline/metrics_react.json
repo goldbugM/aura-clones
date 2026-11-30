@@ -1,0 +1,41 @@
+{
+ "slug": "foldline-react",
+ "overall": 0.536,
+ "structure": 0.555,
+ "copy": 0.224,
+ "design": 0.676,
+ "motion": 0.779,
+ "media": 0.37,
+ "pixel": null,
+ "text_similarity": 0.04,
+ "sections": [
+  11,
+  18
+ ],
+ "headings": [
+  16,
+  36
+ ],
+ "missing_headings": [
+  "a walk you take by unfolding it.",
+  "five days, 58 km, four huts and one bakery."
+ ],
+ "missing_fonts": [
+  "-apple-system",
+  "arial",
+  "var--mono",
+  "var--serif"
+ ],
+ "img_counts": [
+  1,
+  10
+ ],
+ "heights": [
+  18266,
+  18266
+ ],
+ "console_errors": 0,
+ "failed_requests": 0,
+ "shell_render_original": false,
+ "side_by_side": false
+}

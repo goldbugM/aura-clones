@@ -1,0 +1,1 @@
+/[?&]dive=1(&|$)/.test(location.search)&&(document.documentElement.classList.add("fl-dive"),window.FL_LATER=[]);

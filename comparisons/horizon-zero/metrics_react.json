@@ -1,0 +1,42 @@
+{
+ "slug": "horizon-zero-react",
+ "overall": 0.386,
+ "structure": 0.0,
+ "copy": 0.005,
+ "design": 0.908,
+ "motion": 1.0,
+ "media": 0.3,
+ "pixel": 0.461,
+ "text_similarity": 0.008,
+ "sections": [
+  7,
+  0
+ ],
+ "headings": [
+  23,
+  0
+ ],
+ "missing_headings": [
+  "a taste of the void. or all of it.",
+  "beyond is loading.",
+  "break the blockade.",
+  "break the limit.",
+  "bring it home.",
+  "event horizon",
+  "find your line.",
+  "full game"
+ ],
+ "missing_fonts": [],
+ "img_counts": [
+  4,
+  0
+ ],
+ "heights": [
+  7752,
+  900
+ ],
+ "console_errors": 0,
+ "failed_requests": 0,
+ "shell_render_original": false,
+ "side_by_side": true
+}

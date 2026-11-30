@@ -1,0 +1,33 @@
+{
+ "slug": "horizon-zero",
+ "overall": 0.996,
+ "structure": 1.0,
+ "copy": 1.0,
+ "design": 1.0,
+ "motion": 1.0,
+ "media": 1.0,
+ "pixel": 0.975,
+ "text_similarity": 1.0,
+ "sections": [
+  7,
+  7
+ ],
+ "headings": [
+  23,
+  23
+ ],
+ "missing_headings": [],
+ "missing_fonts": [],
+ "img_counts": [
+  4,
+  4
+ ],
+ "heights": [
+  7752,
+  7752
+ ],
+ "console_errors": 0,
+ "failed_requests": 0,
+ "shell_render_original": false,
+ "side_by_side": true
+}

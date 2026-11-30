@@ -1,0 +1,42 @@
+{
+ "slug": "eclipse-last-frontier-react",
+ "overall": 0.26,
+ "structure": 0.5,
+ "copy": 0.011,
+ "design": 0.52,
+ "motion": 0.0,
+ "media": 0.3,
+ "pixel": 0.0,
+ "text_similarity": 0.018,
+ "sections": [
+  0,
+  0
+ ],
+ "headings": [
+  9,
+  0
+ ],
+ "missing_headings": [
+  "choose what survives.",
+  "every legend begins beyond the stars.",
+  "follow the last light.",
+  "it was never dormant.",
+  "some light never dies.",
+  "the dark is alive.",
+  "the field archive 12",
+  "the galaxy is not forgotten."
+ ],
+ "missing_fonts": [],
+ "img_counts": [
+  4,
+  0
+ ],
+ "heights": [
+  9900,
+  0
+ ],
+ "console_errors": 4,
+ "failed_requests": 2,
+ "shell_render_original": false,
+ "side_by_side": true
+}

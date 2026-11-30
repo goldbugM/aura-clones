@@ -1,0 +1,39 @@
+{
+ "slug": "eclipse-last-frontier",
+ "overall": 0.565,
+ "structure": 0.574,
+ "copy": 0.567,
+ "design": 0.0,
+ "motion": 0.796,
+ "media": 0.464,
+ "pixel": 0.946,
+ "text_similarity": 0.847,
+ "sections": [
+  0,
+  0
+ ],
+ "headings": [
+  9,
+  22
+ ],
+ "missing_headings": [
+  "every legend begins beyond the stars.",
+  "follow the last light.",
+  "it was never dormant.",
+  "the galaxy is not forgotten.",
+  "the last city of starlight."
+ ],
+ "missing_fonts": [],
+ "img_counts": [
+  4,
+  17
+ ],
+ "heights": [
+  9900,
+  9900
+ ],
+ "console_errors": 54,
+ "failed_requests": 27,
+ "shell_render_original": false,
+ "side_by_side": true
+}

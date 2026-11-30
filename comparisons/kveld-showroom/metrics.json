@@ -1,0 +1,49 @@
+{
+ "slug": "kveld-showroom",
+ "overall": 0.79,
+ "structure": 0.808,
+ "copy": 0.887,
+ "design": 0.373,
+ "motion": 0.916,
+ "media": 1.0,
+ "pixel": 0.807,
+ "text_similarity": 0.901,
+ "sections": [
+  4,
+  3
+ ],
+ "headings": [
+  16,
+  14
+ ],
+ "missing_headings": [
+  "floe takes twelve weeks .",
+  "six in a line, ours alone."
+ ],
+ "missing_fonts": [
+  "apple color emoji",
+  "consolas",
+  "courier new",
+  "liberation mono",
+  "menlo",
+  "monaco",
+  "noto color emoji",
+  "segoe ui emoji",
+  "segoe ui symbol",
+  "sfmono-regular",
+  "ui-monospace",
+  "ui-sans-serif"
+ ],
+ "img_counts": [
+  8,
+  8
+ ],
+ "heights": [
+  27540,
+  22500
+ ],
+ "console_errors": 395,
+ "failed_requests": 10,
+ "shell_render_original": false,
+ "side_by_side": true
+}

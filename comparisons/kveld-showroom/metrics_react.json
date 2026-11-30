@@ -1,0 +1,49 @@
+{
+ "slug": "kveld-showroom-react",
+ "overall": 0.857,
+ "structure": 0.967,
+ "copy": 0.899,
+ "design": 0.3,
+ "motion": 0.938,
+ "media": 1.0,
+ "pixel": 0.973,
+ "text_similarity": 0.877,
+ "sections": [
+  4,
+  4
+ ],
+ "headings": [
+  16,
+  15
+ ],
+ "missing_headings": [
+  "volume, tone and a three-way ."
+ ],
+ "missing_fonts": [
+  "apple color emoji",
+  "consolas",
+  "courier new",
+  "liberation mono",
+  "menlo",
+  "monaco",
+  "noto color emoji",
+  "segoe ui emoji",
+  "segoe ui symbol",
+  "sfmono-regular",
+  "system-ui",
+  "ui-monospace",
+  "ui-sans-serif"
+ ],
+ "img_counts": [
+  8,
+  8
+ ],
+ "heights": [
+  27540,
+  27540
+ ],
+ "console_errors": 0,
+ "failed_requests": 0,
+ "shell_render_original": false,
+ "side_by_side": true
+}

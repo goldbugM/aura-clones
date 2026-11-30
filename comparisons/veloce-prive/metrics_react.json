@@ -1,0 +1,33 @@
+{
+ "slug": "veloce-prive-react",
+ "overall": 0.648,
+ "structure": 0.85,
+ "copy": 0.565,
+ "design": 0.075,
+ "motion": 0.666,
+ "media": 1.0,
+ "pixel": null,
+ "text_similarity": 0.475,
+ "sections": [
+  10,
+  10
+ ],
+ "headings": [
+  14,
+  20
+ ],
+ "missing_headings": [],
+ "missing_fonts": [],
+ "img_counts": [
+  0,
+  0
+ ],
+ "heights": [
+  17650,
+  17650
+ ],
+ "console_errors": 0,
+ "failed_requests": 0,
+ "shell_render_original": false,
+ "side_by_side": false
+}
